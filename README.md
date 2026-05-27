@@ -6,6 +6,7 @@ Technical notes and derivations for selected research papers. The emphasis is on
 
 - Word2Vec Parameter Learning (arXiv): https://arxiv.org/abs/1411.2738
 - DeepSeek (arXiv): https://arxiv.org/abs/2402.03300
+- Google (arXiv): https://arxiv.org/abs/1706.03762
 
 
 ## Attribution
